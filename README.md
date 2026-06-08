@@ -56,6 +56,10 @@
 <img src="https://img.shields.io/badge/Airflow-017CEE?style=for-the-badge&logo=apacheairflow&logoColor=white" />
 <img src="https://img.shields.io/badge/dbt-FF694B?style=for-the-badge&logo=dbt&logoColor=white" />
 <img src="https://img.shields.io/badge/Snowflake-29B5E8?style=for-the-badge&logo=snowflake&logoColor=white" />
+<img src="https://img.shields.io/badge/Databricks-FF3621?style=for-the-badge&logo=databricks&logoColor=white" />
+<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
+<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
+<img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" />
 
 <br/>
 <br/>
@@ -64,7 +68,7 @@
 <br/>
 
 <a href="#">
-<img src="https://skillicons.dev/icons?i=react,ts,nodejs,tailwind,vite,supabase&theme=dark" />
+<img src="https://skillicons.dev/icons?i=java,react,ts,nodejs,tailwind,vite,supabase,firebase,mongodb&theme=dark" />
 </a>
 
 <br/>
@@ -74,8 +78,12 @@
 <br/>
 
 <a href="#">
-<img src="https://skillicons.dev/icons?i=git,github,vscode,linux,aws&theme=dark" />
+<img src="https://skillicons.dev/icons?i=git,github,vscode,linux,docker,aws,gcp,terraform&theme=dark" />
 </a>
+
+<br/>
+
+<img src="https://img.shields.io/badge/DBeaver-382923?style=for-the-badge&logo=dbeaver&logoColor=white" />
 
 </div>
 
