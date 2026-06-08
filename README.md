@@ -10,41 +10,72 @@
 
 ---
 
-## 🧑‍💻 About Me
+<!-- About Me - Styled Card -->
+<div align="center">
+<table>
+<tr>
+<td>
 
-```yaml
-name: Mustafa
-role: Data Engineer | Full-Stack Developer | Gamer
-currently_playing: ♟️ Chess
-code: [Python, TypeScript, SQL, Java, React]
-ask_me_about: [Data Pipelines, Web Apps, Gaming Strats]
-fun_fact: I debug code and opponents with equal intensity
-```
+### 🎭 **The Three Faces of Mustafa**
+
+</td>
+</tr>
+<tr>
+<td>
+
+🔧 **By Day** — I wrangle data pipelines, tame unruly datasets, and make Spark behave
+
+🎓 **By Study** — I architect full-stack apps with React, TypeScript & cloud-native backends
+
+🎮 **By Night** — I obliterate opponents in games with the same precision I debug code
+
+♟️ **Always** — Down for a chess match. Your move.
+
+</td>
+</tr>
+</table>
+</div>
 
 ---
 
-## 🛠️ Tech Arsenal
+## ⚔️ Tech Arsenal
 
 <div align="center">
 
-<!-- Data Engineering -->
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+### 🏗️ Data Engineering
+<br/>
+
+<a href="#">
+<img src="https://skillicons.dev/icons?i=python,postgres,kafka,docker&theme=dark" />
+</a>
+
+<br/>
+<br/>
+
 <img src="https://img.shields.io/badge/Apache_Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white" />
-<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" />
 <img src="https://img.shields.io/badge/Airflow-017CEE?style=for-the-badge&logo=apacheairflow&logoColor=white" />
+<img src="https://img.shields.io/badge/dbt-FF694B?style=for-the-badge&logo=dbt&logoColor=white" />
+<img src="https://img.shields.io/badge/Snowflake-29B5E8?style=for-the-badge&logo=snowflake&logoColor=white" />
 
-<!-- Full Stack -->
-<img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black" />
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
-<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
-<img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" />
-<img src="https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white" />
-<img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" />
+<br/>
+<br/>
 
-<!-- Tools -->
-<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-<img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
+### 🌐 Full-Stack Development
+<br/>
+
+<a href="#">
+<img src="https://skillicons.dev/icons?i=react,ts,nodejs,tailwind,vite,supabase&theme=dark" />
+</a>
+
+<br/>
+<br/>
+
+### 🧰 Tools & Platforms
+<br/>
+
+<a href="#">
+<img src="https://skillicons.dev/icons?i=git,github,vscode,linux,aws&theme=dark" />
+</a>
 
 </div>
 
@@ -53,40 +84,62 @@ fun_fact: I debug code and opponents with equal intensity
 ## 📊 GitHub Stats
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=sayyedmustafa&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=6C3FE8&icon_color=6C3FE8&text_color=FFFFFF" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sayyedmustafa&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=6C3FE8&text_color=FFFFFF" width="48%" />
-</div>
 
----
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-sigma-five.vercel.app/api?username=sayyedmustafa&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=6C3FE8&icon_color=6C3FE8&text_color=FFFFFF" />
+  <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=sayyedmustafa&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=6C3FE8&icon_color=6C3FE8&text_color=FFFFFF" width="48%" />
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=sayyedmustafa&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=6C3FE8&text_color=FFFFFF" />
+  <img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=sayyedmustafa&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=6C3FE8&text_color=FFFFFF" width="48%" />
+</picture>
 
-## 🎯 Currently
+<br/>
+<br/>
 
-- 🔨 Building a **Gym Management App** (React + Supabase)
-- ♟️ Playing **Chess** — always up for a game
-- 📚 Exploring **System Design** & **Cloud Architecture**
-
----
-
-## 🎵 Vibing To
-
-<div align="center">
-
-[![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=YOUR_SPOTIFY_USER_ID&cover_image=true&theme=novatorem&show_offline=false&background_color=0d1117&interchange=true&bar_color=6C3FE8)](https://spotify-github-profile.kittinanx.com/api/view?uid=YOUR_SPOTIFY_USER_ID&redirect=true)
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=sayyedmustafa&theme=tokyonight&hide_border=true&background=0D1117&ring=6C3FE8&fire=6C3FE8&currStreakLabel=FFFFFF" width="60%" />
 
 </div>
 
 ---
 
-## 👀 Profile Views
+## 🚀 What I'm Up To
 
 <div align="center">
+<table>
+<tr>
+<td align="center" width="33%">
 
-![](https://komarev.com/ghpvc/?username=sayyedmustafa&color=6C3FE8&style=for-the-badge&label=PROFILE+VIEWS)
+<img src="https://img.shields.io/badge/🔨_BUILDING-Gym_App-6C3FE8?style=for-the-badge" />
+<br/>
+<sub>React + Supabase + TypeScript</sub>
 
+</td>
+<td align="center" width="33%">
+
+<img src="https://img.shields.io/badge/♟️_PLAYING-Chess-1B1F23?style=for-the-badge" />
+<br/>
+<sub>Always up for a match</sub>
+
+</td>
+<td align="center" width="33%">
+
+<img src="https://img.shields.io/badge/📚_LEARNING-System_Design-FF6B6B?style=for-the-badge" />
+<br/>
+<sub>Scaling to millions</sub>
+
+</td>
+</tr>
+</table>
 </div>
 
 ---
 
 <div align="center">
+  
+  **💬 Let's connect — I don't bite (unless it's a chess match)**
+
+  <br/>
+
   <img src="https://capsule-render.vercel.app/api?type=waving&color=6C3FE8&height=100&section=footer" width="100%" />
 </div>
