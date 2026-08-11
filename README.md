@@ -89,28 +89,6 @@
 
 ---
 
-## 📊 GitHub Stats
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-sigma-five.vercel.app/api?username=sayyedmustafa&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=6C3FE8&icon_color=6C3FE8&text_color=FFFFFF" />
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=sayyedmustafa&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=6C3FE8&icon_color=6C3FE8&text_color=FFFFFF" width="48%" />
-</picture>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=sayyedmustafa&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=6C3FE8&text_color=FFFFFF" />
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=sayyedmustafa&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=6C3FE8&text_color=FFFFFF" width="48%" />
-</picture>
-
-<br/>
-<br/>
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=sayyedmustafa&theme=tokyonight&hide_border=true&background=0D1117&ring=6C3FE8&fire=6C3FE8&currStreakLabel=FFFFFF" width="60%" />
-
-</div>
-
----
-
 ## 🚀 What I'm Up To
 
 <div align="center">
